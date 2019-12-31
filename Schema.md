@@ -45,6 +45,18 @@
 * `owner_id` references `users`
 * index on `owner_id`
 
+## Comments
+| Column name | Data type | Details                   |
+| ----------- |:---------:| -------------------------:|
+| `id`        | integer   | not null, primary key     |
+| `body`      | text      | not null                  |
+| `owner_id`  | integer   | not null, unique          |
+| `created_at`| datetime  | not null                  |
+| `updated_at`| datetime  | not null                  |
+
+* `owner_id` references `users`
+* index on `owner_id`
+
 ## Boosts
 | Column name  | Data type | Details                   |
 | ------------ |:---------:| -------------------------:|
