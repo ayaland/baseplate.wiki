@@ -8,7 +8,7 @@
 | `password_digest`     | string    | not null, indexed, unique |
 | `session_token`       | string    | not null, unique          |
 | `email`               | string    | not null, unique          |
-| `todos`               | array     | unique
+| `todos`               | array     | unique                    |
 | `theme`               | symbol?   | not null                  |
 | `timezone`            | datetime  | not null                  |
 | `first_weekday`       | datetime  | not null                  |
@@ -18,6 +18,15 @@
 * index on `id`, `unique: true`
 * index on `email`, `unique: true`
 * index on `session_token`, `unique: true`
+
+
+## Projects
+| Column name | Data type | Details                   |
+| ----------- |:---------:| -------------------------:|
+| `id`        | integer   | not null, primary key     |
+| `name`      | string    | not null, unique          |
+| `todos`     | array     |                           |
+| `messages`  | array     |                           |
 
 ## To Dos
 | Column name | Data type | Details                   |
