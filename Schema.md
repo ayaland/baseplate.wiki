@@ -39,11 +39,12 @@
 | `title`     | string    | not null, indexed, unique |
 | `body`      | text      | not null                  |
 | `owner_id`  | integer   | not null, unique          |
-| `subscribers`| string   | unique                    |
+| `subscribers`| array    | unique                    |
 | `created_at`| datetime  | not null                  |
 | `updated_at`| datetime  | not null                  |
 
 * `owner_id` references `users`
+* `subscribers` references `users`
 * index on `owner_id`
 
 ## Comments
