@@ -66,6 +66,8 @@
 | ------------ |:---------:| -------------------------:|
 | `id`         | integer   | not null, primary key     |
 | `user_id`    | string    | not null, indexed, unique |
+| `body`       | string    |                           |
+| `emoji`      | utf8mb4   |                           |
 | `message_id` | integer   | not null                  |
 | `created_at` | datetime  | not null                  |
 | `updated_at` | datetime  | not null                  |
