@@ -53,11 +53,13 @@
 | `id`        | integer   | not null, primary key     |
 | `body`      | text      | not null                  |
 | `owner_id`  | integer   | not null, unique          |
+| `message_id`| integer   | not null                  |
 | `created_at`| datetime  | not null                  |
 | `updated_at`| datetime  | not null                  |
 
 * `owner_id` references `users`
-* index on `owner_id`
+* `message_id` references `messages`
+* index on `message_id`
 
 ## Boosts
 | Column name  | Data type | Details                   |
