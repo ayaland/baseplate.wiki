@@ -8,6 +8,7 @@
 | `password_digest`     | string    | not null, indexed, unique |
 | `session_token`       | string    | not null, unique          |
 | `email`               | string    | not null, unique          |
+| `todos`               | array     | unique
 | `theme`               | symbol?   | not null                  |
 | `timezone`            | datetime  | not null                  |
 | `first_weekday`       | datetime  | not null                  |
