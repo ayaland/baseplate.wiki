@@ -5,20 +5,20 @@
         id: 1,
         name: "roof wrong color",
         body: "we need more red 2 x 8 slopes",
-        ownerId: 11,
+        ownerId: 11
       },
       2: {
         id: 2,
         name: "Finish adding tree leaves",
         body: "There can never be too many!",
-        ownerId: 11,
+        ownerId: 11
       },
      3: {
        id: 3,
        name: "swap narrow transparent neon canopy for full half-dome",
        body: "there can never be enough neon"
-       ownerId: 11,
-      },
+       ownerId: 11
+      }
     },
     users: {
       11: {
@@ -35,7 +35,7 @@
         bio: "We are smiling and industrious.",
         email: "neon10@fgeneration.com",
         them: :black,
-        todos: [2],
+        todos: [2]
       }
     },
     messages: {
@@ -57,7 +57,7 @@
         body: "from an aesthetic viewpoint",
         subscribers: [25]
       },
-    }
+    },
   },
   boosts: {
      21: {
@@ -65,14 +65,14 @@
       body: "",
       emoji: :green_apple: ,
       messageId: "12"
-     },
+     }
   },
   ui: {
     loading: true/false
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    messageBoard: ["Message cannot be blank"],
+    messageBoard: ["Message cannot be blank"]
   },
   session: { currentUserId: 25 }
 }
