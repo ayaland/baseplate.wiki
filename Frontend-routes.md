@@ -1,2 +1,4 @@
+Component overview:
 * Root
- * App
+* * App
+* * * NavBar
