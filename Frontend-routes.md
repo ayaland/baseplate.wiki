@@ -1,2 +1,2 @@
 * Root
-* * App
+ * App
