@@ -15,14 +15,12 @@
 * index on `email`, `unique: true`
 * index on `session_token`, `unique: true`
 
-
 ## Projects
 | Column name | Data type | Details                   |
 | ----------- |:---------:| -------------------------:|
 | `id`        | integer   | not null, primary key     |
 | `name`      | string    | not null, unique          |
-| `todos`     | array     |                           |
-| `messages`  | array     |                           |
+| `owner_id`  | integer   | not null                  |
 
 ## To Dos
 | Column name | Data type | Details                   |
@@ -44,12 +42,13 @@
 | `title`     | string    | not null, indexed, unique |
 | `body`      | text      | not null                  |
 | `owner_id`  | integer   | not null, unique          |
-|`subscribers`| array     | unique                    |
+| `project_id | integer   | not null, unique          |
 | `created_at`| datetime  | not null                  |
 | `updated_at`| datetime  | not null                  |
 
 * `owner_id` references `users`
 * `subscribers` references `users`
+* `project_id` references `projects`
 * index on `owner_id`
 
 ## Subscribers
