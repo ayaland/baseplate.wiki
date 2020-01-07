@@ -31,8 +31,9 @@
 | `id`        | integer   | not null, primary key     |
 | `name`      | string    | not null                  |
 | `body`      | text      | not null                  |
-| `project_id | text      | not null, unique          |
+| `project_id`| integer   | not null, unique          |
 | `owner_id`  | integer   | not null, unique          |
+|`subscribers`| 
 | `created_at`| datetime  | not null                  |
 | `updated_at`| datetime  | not null                  |
 
@@ -46,20 +47,22 @@
 | `title`     | string    | not null, indexed, unique |
 | `body`      | text      | not null                  |
 | `owner_id`  | integer   | not null, unique          |
-| `project_id | integer   | not null, unique          |
+| `project_id`| integer   | not null, unique          |
 | `created_at`| datetime  | not null                  |
 | `updated_at`| datetime  | not null                  |
 
 * `owner_id` references `users`
-* `subscribers` references `users`
 * `project_id` references `projects`
 * index on `owner_id`
 
 ## Subscribers
-| Column name | Data type | Details                   |
-| ----------- |:---------:| -------------------------:|
-| `message_id`| integer   | not null                  |
-|`subscribers`| integer   | not null                  |
+| Column name     | Data type | Details                   |
+| --------------- |:---------:| -------------------------:|
+| `user_id`       | integer   | not null                  |
+|`subscribed_id`  | integer   | not null                  |
+|`subscribed_type`| string    | not null                  |
+
+* `subscribed_id` is polymorphic association - references `messages` and `to dos`
 
 ## Comments
 | Column name | Data type | Details                   |
