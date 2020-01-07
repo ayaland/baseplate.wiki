@@ -6,11 +6,8 @@
 | `bio`                 | text      |                           |
 | `email`               | string    | not null, unique          |
 | `password_digest`     | string    | not null, indexed, unique |
-| `session_token`       | string    | not null, unique          |
 | `email`               | string    | not null, unique          |
 | `theme`               | symbol?   | not null                  |
-| `timezone`            | datetime  | not null                  |
-| `first_weekday`       | datetime  | not null                  |
 | `created_at`          | datetime  | not null                  |
 | `updated_at`          | datetime  | not null                  |
 
@@ -47,7 +44,7 @@
 | `title`     | string    | not null, indexed, unique |
 | `body`      | text      | not null                  |
 | `owner_id`  | integer   | not null, unique          |
-| `subscribers`| array    | unique                    |
+|`subscribers`| array     | unique                    |
 | `created_at`| datetime  | not null                  |
 | `updated_at`| datetime  | not null                  |
 
