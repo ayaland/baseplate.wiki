@@ -7,7 +7,6 @@
 | `email`               | string    | not null, unique          |
 | `password_digest`     | string    | not null, indexed, unique |
 | `email`               | string    | not null, unique          |
-| `theme`               | symbol?   | not null                  |
 | `created_at`          | datetime  | not null                  |
 | `updated_at`          | datetime  | not null                  |
 
