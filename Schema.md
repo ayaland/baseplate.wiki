@@ -22,12 +22,16 @@
 | `name`      | string    | not null, unique          |
 | `owner_id`  | integer   | not null                  |
 
+* index on `id`, `unique: true`
+* `owner_id` references `users`
+
 ## To Dos
 | Column name | Data type | Details                   |
 | ----------- |:---------:| -------------------------:|
 | `id`        | integer   | not null, primary key     |
-| `name`      | string    | not null, indexed, unique |
+| `name`      | string    | not null                  |
 | `body`      | text      | not null                  |
+| `project_id | text      | not null, unique          |
 | `owner_id`  | integer   | not null, unique          |
 | `created_at`| datetime  | not null                  |
 | `updated_at`| datetime  | not null                  |
