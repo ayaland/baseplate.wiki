@@ -55,6 +55,12 @@
 * `subscribers` references `users`
 * index on `owner_id`
 
+## Subscribers
+| Column name | Data type | Details                   |
+| ----------- |:---------:| -------------------------:|
+| `message_id`| integer   | not null                  |
+|`subscribers`| integer   | not null                  |
+
 ## Comments
 | Column name | Data type | Details                   |
 | ----------- |:---------:| -------------------------:|
