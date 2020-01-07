@@ -25,15 +25,13 @@
         id: 11,
         name: "Forestman2",
         bio: "V-necks >> collars",
-        email: "wfeather@hideout.com",
-        theme: :green,       
+        email: "wfeather@hideout.com",     
       },
       25: {
         id: 25,
         name: "Blacktron",
         bio: "We are smiling and industrious.",
         email: "neon10@fgeneration.com",
-        them: :black,
       }
     },
     messages: {
