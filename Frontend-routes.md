@@ -7,7 +7,8 @@ Frontend routes:
 * `/:userId`
 *  * `ProjectsHome`
 * `/login` & `/signup` (Basecamp outsources their login to another site)
-*  * `SessionForm`
+*  * `LoginForm`
+*  * `SignupForm`
 * `/:userId/projects/:projectId`
 *  * `ProjectHome`
 * `/:userId/projects/:projectId/buckets/message_boards/:messageboardId`
