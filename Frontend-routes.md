@@ -4,8 +4,10 @@ Component overview:
 * * * `NavBar`
 
 Frontend routes:
+* `/`
+*  * `Splash`
 * `/:userId`
-*  * `ProjectsHome`
+*  * `Homepage`
 * `/login` & `/signup` (Basecamp outsources their login to another site)
 *  * `LoginForm`
 *  * `SignupForm`
