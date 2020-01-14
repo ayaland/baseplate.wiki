@@ -18,7 +18,7 @@
 | Column name | Data type | Details                   |
 | ----------- |:---------:| -------------------------:|
 | `id`        | integer   | not null, primary key     |
-| `name`      | string    | not null, unique          |
+| `name`      | string    | not null                  |
 | `owner_id`  | integer   | not null                  |
 
 * index on `id`, `unique: true`
