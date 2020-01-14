@@ -37,7 +37,9 @@
 | `updated_at`| datetime  | not null                  |
 
 * `owner_id` references `users`
+* `project_id` references `projects`
 * index on `owner_id`
+* index on `project_id`
 
 ## Messages
 | Column name | Data type | Details                   |
