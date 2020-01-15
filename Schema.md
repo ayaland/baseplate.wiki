@@ -19,6 +19,7 @@
 | ----------- |:---------:| -------------------------:|
 | `id`        | integer   | not null, primary key     |
 | `name`      | string    | not null                  |
+|`description`| string    |                           |
 | `owner_id`  | integer   | not null                  |
 
 * index on `id`, `unique: true`
