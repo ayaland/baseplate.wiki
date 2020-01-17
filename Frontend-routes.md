@@ -16,7 +16,7 @@ Frontend routes:
 *  * `SignupForm`
 * `/:userId/projects/:projectId`
 *  * `ProjectHome`
-* `/:userId/projects/:projectId/message_boards/:messageboardId`
+* `/:userId/projects/:projectId/messages/`
 *  * `ProjectMessageboard`
 * `/:userId/projects/:projectId/todos/`
 *  * `To Do List`
