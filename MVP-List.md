@@ -7,15 +7,17 @@
 3. Projects (3 days)
 * users (signed in) can: 
   *  *  create projects
-  *  *  post messages
-  *  *  create to-do list
 
-4. Todos (3 days)
+4. Message Board (2 days)
+* users (signed in) can:
+  *  * post messages to project message board
+
+5. Todos (3 days)
 * users (signed in) can:
   *  *  create todos
   *  *  assign todos to users
 
-5. Splash/intro pages
+6. Splash/intro pages
 * visitors can see:
   *  *  How it works
   *  *  Before & after
