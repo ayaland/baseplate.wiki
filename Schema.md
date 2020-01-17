@@ -46,16 +46,16 @@
 | Column name | Data type | Details                   |
 | ----------- |:---------:| -------------------------:|
 | `id`        | integer   | not null, primary key     |
-| `title`     | string    | not null, indexed         |
+| `title`     | string    | not null                  |
 | `body`      | text      | not null                  |
 | `owner_id`  | integer   | not null                  |
-| `project_id`| integer   | not null                  |
+| `project_id`| integer   | not null, indexed         |
 | `created_at`| datetime  | not null                  |
 | `updated_at`| datetime  | not null                  |
 
 * `owner_id` references `users`
 * `project_id` references `projects`
-* index on `owner_id`
+* index on `project_id`
 
 ## Subscribers
 | Column name     | Data type | Details                   |
