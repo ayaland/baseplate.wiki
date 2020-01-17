@@ -18,3 +18,5 @@ Frontend routes:
 *  * `ProjectHome`
 * `/:userId/projects/:projectId/buckets/message_boards/:messageboardId`
 *  * `ProjectMessageboard`
+* `/:userId/projects/:projectId/buckets/todos/`
+*  * `To Do List`
