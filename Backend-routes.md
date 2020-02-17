@@ -12,4 +12,6 @@
   *  `DELETE /api/session` - log out
 
 ### projects
-  *  `GET /api/users/:id`
+  *  `GET /api/projects/${id}` - project home
+  *  `GET /api/projects` <- pass user id - homepage
+  *  `POST /api/projects` <- pass project - create project
