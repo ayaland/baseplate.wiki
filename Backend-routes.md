@@ -12,6 +12,11 @@
   *  `DELETE /api/session` - log out
 
 ### projects
-  *  `GET /api/projects/${id}` - project home if logged in and subscribed
-  *  `GET /api/projects` <- pass user id - homepage
+  *  `GET /api/projects` <- pass user id - projects homepage
+  *  `GET /api/projects/${projectId}` - project home if logged in and subscribed
   *  `POST /api/projects` <- pass project - create project
+
+### messages
+  *  `GET /api/projects/${projectId}/messages` - all messages from specified project
+  *  `POST /api/projects/${projectId}/messages` - posts message
+  *  `DELETE /api/projects/${projectId}/messages/${messageId}` - deletes message if logged in and author
