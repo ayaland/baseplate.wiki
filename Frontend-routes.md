@@ -17,8 +17,10 @@ Frontend routes:
 * `/projects/:projectId`
 *  * `ProjectHome`
 * `/projects/new`
-*  * New project
+*  * `New project`
 * `/projects/:projectId/messages/`
 *  * `ProjectMessageboard`
+* `/projects/:projectId/messages/new`
+*  * `New message`
 * `/projects/:projectId/todos/`
 *  * `To Do List`
