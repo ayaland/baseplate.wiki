@@ -6,17 +6,19 @@ Component overview:
 
 Frontend routes:
 * `/`
-*  * `Splash` - if not logged in
-* `/`
-*  * `Homepage` - if logged in
-* `/`
-*  * `Log out` - dropdown menu
-* `/login` & `/signup` (Basecamp outsources their login to another site)
+*  * `Splash`
+* `/:userId`
+*  * `Homepage`
+
+* `/login` & `/signup`
 *  * `LoginForm`
 *  * `SignupForm`
+
 * `/projects/:projectId`
 *  * `ProjectHome`
-* `/:userId/projects/:projectId/messages/`
+* `/projects/new`
+*  * New project
+* `/projects/:projectId/messages/`
 *  * `ProjectMessageboard`
-* `/:userId/projects/:projectId/todos/`
+* `/projects/:projectId/todos/`
 *  * `To Do List`
