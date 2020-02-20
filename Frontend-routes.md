@@ -1,6 +1,6 @@
 Component overview:
 * `Root`
-** `App`
+* * * * `App`
 * * * `NavBar`
 * * * * `Settings`
 
