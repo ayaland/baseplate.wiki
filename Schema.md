@@ -20,7 +20,7 @@
 | `id`        | integer   | not null, primary key     |
 | `name`      | string    | not null                  |
 |`description`| string    |                           |
-| `owner_id`  | integer   | not null                  |
+| `owner_id`  | integer   | not null                  |     
 
 * index on `id`, `unique: true`
 * `owner_id` references `users`
@@ -50,6 +50,7 @@
 | `body`      | text      | not null                  |
 | `owner_id`  | integer   | not null                  |
 | `project_id`| integer   | not null, indexed         |
+|`author_name`| string    | not null                  |
 | `created_at`| datetime  | not null                  |
 | `updated_at`| datetime  | not null                  |
 
@@ -73,6 +74,7 @@
 | `body`      | text      | not null                  |
 | `owner_id`  | integer   | not null, unique          |
 | `message_id`| integer   | not null                  |
+|`author_name`| string    | not null                  |
 | `created_at`| datetime  | not null                  |
 | `updated_at`| datetime  | not null                  |
 
